@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "label": "Baseline (2025 prices, NL grid 0.20 kg/kWh)",
+    "overrides": {}
+  },
+  "decarbonised_grid": {
+    "label": "Decarbonised grid (0.05 kg/kWh)",
+    "overrides": {"ef_grid_kg_kwh": 0.05}
+  },
+  "energy_price_shock": {
+    "label": "Energy price shock (power 0.30, gas 0.08 EUR/kWh)",
+    "overrides": {"elec_price_eur_kwh": 0.30, "gas_price_eur_kwh": 0.08}
+  },
+  "no_waste_heat": {
+    "label": "No industrial / data-centre waste heat",
+    "overrides": {"_disable_waste_heat": true}
+  }
+}

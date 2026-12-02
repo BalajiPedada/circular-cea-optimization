@@ -1,0 +1,3 @@
+facility,name,module_area_m2,capex_eur_m2_yr,water_recirc_saving
+GH,Glass greenhouse (no artificial light),10000,14,0.45
+VF,Vertical farm (LED; area = cultivation area),2000,170,0.35

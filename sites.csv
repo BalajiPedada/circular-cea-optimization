@@ -1,0 +1,6 @@
+site,name,x_km,y_km,fixed_cost_eur_yr,max_gh_modules,max_vf_modules,pv_max_kwp,wh_available,wh_cap_mwh_month,wh_price_eur_kwh,wh_elec_kwh_per_kwh,wh_ef_kg_kwh,wh_fixed_eur_yr,rw_fixed_eur_yr
+S1,Port industrial park,10,20,120000,4,6,1500,1,600,0.015,0.0,0.014,60000,40000
+S2,Data-centre campus,35,30,150000,2,8,800,1,400,0.020,0.25,0.0,90000,40000
+S3,City-centre warehouse,40,22,200000,0,5,600,0,0,0,0,0,0,40000
+S4,Greenhouse cluster,15,8,80000,8,2,300,0,0,0,0,0,0,20000
+S5,Logistics park,52,38,110000,3,6,3000,0,0,0,0,0,0,40000

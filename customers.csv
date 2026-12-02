@@ -1,0 +1,9 @@
+customer,name,x_km,y_km,demand_share
+C1,City hub north,38,34,0.18
+C2,City hub centre,42,24,0.22
+C3,City hub south,36,14,0.12
+C4,Retail DC west,18,28,0.10
+C5,Retail DC east,56,30,0.12
+C6,Suburb A,25,40,0.08
+C7,Suburb B,50,10,0.08
+C8,Port town,8,12,0.10

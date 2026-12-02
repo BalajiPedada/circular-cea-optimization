@@ -1,0 +1,7 @@
+crop,season,months,origin,cost_eur_kg,ghg_kg_per_kg,blue_water_l_per_kg
+tomato,summer,5-9,NL/BE conventional greenhouse market,1.25,0.45,15
+tomato,winter,10-4,Southern Spain / Morocco (trucked),1.60,0.60,60
+lettuce,summer,5-9,Regional open field (NL/DE),1.10,0.25,5
+lettuce,winter,10-4,Spain open field (trucked),1.50,0.55,30
+herbs,summer,5-9,EU field / greenhouse (trucked),6.00,0.90,20
+herbs,winter,10-4,Air-freighted (East Africa / Middle East),11.00,6.00,45

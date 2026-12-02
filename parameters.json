@@ -1,0 +1,30 @@
+{
+  "_note": "Synthetic, illustrative values in plausible ranges for the Netherlands; not calibrated. See README section 'Data and assumptions'.",
+  "annual_demand_kg": {"tomato": 9000000, "lettuce": 3000000, "herbs": 400000},
+
+  "elec_price_eur_kwh": 0.18,
+  "pv_export_price_eur_kwh": 0.05,
+  "gas_price_eur_kwh": 0.045,
+  "boiler_efficiency": 0.90,
+  "water_price_eur_m3": 1.20,
+  "carbon_price_eur_t": 0.0,
+
+  "ef_grid_kg_kwh": 0.20,
+  "ef_gas_kg_kwh_fuel": 0.202,
+  "ef_pv_kg_kwh": 0.06,
+
+  "pv_yield_kwh_kwp_yr": 900,
+  "pv_capex_eur_kwp_yr": 73,
+  "pv_fixed_eur_yr": 10000,
+
+  "rv_fixed_eur_yr": 70000,
+  "rv_opex_eur_kg": 0.010,
+  "biogas_heat_kwh_per_kg": 0.23,
+  "residue_disposal_cost_eur_kg": 0.045,
+  "ef_residue_disposal_kg_kg": 0.08,
+  "ef_residue_digestion_kg_kg": 0.02,
+
+  "transport_cost_eur_kgkm": 0.0015,
+  "ef_transport_kg_kgkm": 0.00025,
+  "road_factor": 1.3
+}

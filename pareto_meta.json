@@ -1,0 +1,21 @@
+{
+ "n_milps": 34,
+ "runtime_s": 175.64028283699997,
+ "n_front": 25,
+ "compromise_index": 13,
+ "model_size": {
+  "variables": 2365,
+  "integer_variables": 31,
+  "constraints": 1003
+ },
+ "ideal": {
+  "cost": 17177352.79292648,
+  "ghg": 5953892.370396868,
+  "water": 208157.0208167001
+ },
+ "nadir": {
+  "cost": 33343716.204640243,
+  "ghg": 15840835.11413137,
+  "water": 401334.2600910216
+ }
+}

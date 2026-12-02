@@ -1,0 +1,6 @@
+facility,crop,yield_kg_m2_yr,yield_profile,elec_kwh_per_kg,heat_kwh_m2_yr,water_l_per_kg,residue_kg_per_kg,opex_eur_m2_yr
+GH,tomato,60,gh_fruit,0.5,280,22,0.30,32
+GH,lettuce,35,gh_leafy,0.9,200,25,0.20,28
+GH,herbs,22,gh_leafy,1.4,240,35,0.25,35
+VF,lettuce,70,flat,9.0,0,3.0,0.15,95
+VF,herbs,40,flat,11.0,0,4.0,0.20,110
